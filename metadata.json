@@ -1,0 +1,6 @@
+{
+  "name": "algox",
+  "description": "Your UNFAIR Advantage For Tech Interviews. Curated DSA sheets from top educators, company-wise questions, 20 DSA patterns, activity tracking, and interview experiences.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
